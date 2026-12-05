@@ -12,7 +12,8 @@
 					"type": "LinkedServiceReference"
 				},
 				"secretName": "databricks-token"
-			}
+			},
+			"existingClusterId": "1205-085706-0o73gdqz"
 		}
 	}
 }
